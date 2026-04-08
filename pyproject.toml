@@ -1,0 +1,39 @@
+[build-system]
+requires = ["setuptools>=61.0", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "webexec"
+version = "1.0.0"
+authors = [
+    {name = "ZeroTeam", email = "ytfireua@gmail.com"}
+]
+description = "Fetch and execute Python scripts from any raw URL"
+readme = "README.md"
+license = {text = "MIT"}
+requires-python = ">=3.7"
+classifiers = [
+    "Development Status :: 5 - Production/Stable",
+    "Intended Audience :: Developers",
+    "License :: OSI Approved :: MIT License",
+    "Operating System :: OS Independent",
+    "Programming Language :: Python :: 3",
+    "Programming Language :: Python :: 3.7",
+    "Programming Language :: Python :: 3.8",
+    "Programming Language :: Python :: 3.9",
+    "Programming Language :: Python :: 3.10",
+    "Programming Language :: Python :: 3.11",
+    "Programming Language :: Python :: 3.12",
+    "Topic :: Software Development :: Libraries :: Python Modules",
+    "Topic :: Internet :: WWW/HTTP",
+]
+keywords = ["web", "exec", "remote", "script", "fetch", "url"]
+
+[project.urls]
+Homepage = "https://github.com/zeroteam/webexec"
+Repository = "https://github.com/zeroteam/webexec"
+Issues = "https://github.com/zeroteam/webexec/issues"
+
+[tool.setuptools.packages.find]
+where = ["."]
+include = ["webexec*"]
